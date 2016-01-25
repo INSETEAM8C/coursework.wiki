@@ -1,0 +1,1 @@
+This project aims to provide interoperability to the market of chart-creating applications, and will (eventually) allow users to create WBT, PERT and GANTT charts using common data.
